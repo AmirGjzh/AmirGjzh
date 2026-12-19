@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 504" width="900" height="504" role="img" aria-label="Hi, I’m AmirMohammad. Interested in software engineering and web design, with experience in algorithmic and programming contests. About me: Computer Engineering student at Shahid Beheshti University; currently learning full-stack web development; experience in programming contests; enjoys exploring operating systems and algorithmic problem-solving on the side.">
   <defs>
-    <radialGradient id="g1" cx="12%" cy="0%" r="58%">
+    <radialGradient id="g1" cx="32%" cy="0%" r="55%">
       <stop offset="0%" stop-color="#e4eefa" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#e4eefa" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="g2" cx="92%" cy="8%" r="48%">
+    <radialGradient id="g2" cx="68%" cy="4%" r="48%">
       <stop offset="0%" stop-color="#ece9fa" stop-opacity="0.4"/>
       <stop offset="100%" stop-color="#ece9fa" stop-opacity="0"/>
     </radialGradient>
@@ -41,15 +41,16 @@
   </g>
   <path d="M0.5 504V16A15.5 15.5 0 0 1 16 0.5H884A15.5 15.5 0 0 1 899.5 16V504" fill="none" stroke="#e2e8f0"/>
 
-  <text class="t" x="52" y="80" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#0f172a">Hi, I’m AmirMohammad</text>
+  <text class="t" x="450" y="80" text-anchor="middle" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#0f172a">Hi, I’m AmirMohammad</text>
 
-  <rect x="52" y="102" width="3" height="17" rx="1.5" fill="#4b6b96"/>
-  <text class="t r1" x="66" y="116" font-size="18" font-weight="600" fill="#3b5880">Computer Engineering Student</text>
-  <text class="t r2" x="66" y="116" font-size="18" font-weight="600" fill="#3b5880">Software Engineering &amp; Web Design</text>
-  <text class="t r3" x="66" y="116" font-size="18" font-weight="600" fill="#3b5880">Algorithms &amp; Competitive Programming</text>
+  <text class="t r1" x="450" y="116" text-anchor="middle" font-size="18" font-weight="600" fill="#3b5880">Computer Engineering Student</text>
+  <text class="t r2" x="450" y="116" text-anchor="middle" font-size="18" font-weight="600" fill="#3b5880">Software Engineering &amp; Web Design</text>
+  <text class="t r3" x="450" y="116" text-anchor="middle" font-size="18" font-weight="600" fill="#3b5880">Algorithms &amp; Competitive Programming</text>
 
-  <text class="t" x="52" y="158" font-size="16" font-weight="400" fill="#475569">Interested in software engineering and web design,</text>
-  <text class="t" x="52" y="183" font-size="16" font-weight="400" fill="#475569">with experience in algorithmic and programming contests.</text>
+  <rect x="426" y="132" width="48" height="2" rx="1" fill="#4b6b96" opacity="0.45"/>
+
+  <text class="t" x="450" y="160" text-anchor="middle" font-size="16" font-weight="400" fill="#475569">Interested in software engineering and web design,</text>
+  <text class="t" x="450" y="185" text-anchor="middle" font-size="16" font-weight="400" fill="#475569">with experience in algorithmic and programming contests.</text>
 
   <text class="t" x="52" y="230" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#64748b">About me</text>
   <line x1="136" y1="225.5" x2="848" y2="225.5" stroke="#e2e8f0" stroke-width="1"/>
